@@ -1,0 +1,18 @@
+﻿[
+    {
+        "Path":  "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+        "Name":  "NoAutoUpdate",
+        "KeyExisted":  true,
+        "ValueExisted":  true,
+        "Value":  1,
+        "Kind":  "DWord"
+    },
+    {
+        "Path":  "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+        "Name":  "GlobalUserDisabled",
+        "KeyExisted":  true,
+        "ValueExisted":  true,
+        "Value":  1,
+        "Kind":  "DWord"
+    }
+]
